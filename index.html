@@ -680,7 +680,7 @@
     filterDate.addEventListener('change', renderLogs);
 
     applyEditUI();
-    if (APPS_SCRIPT_URL) 
+    if (APPS_SCRIPT_URL) {
       setSyncStatus('Menghubungkan Online...', false);
       pullFromSheets();
       setInterval(pullFromSheets, POLL_MS);
